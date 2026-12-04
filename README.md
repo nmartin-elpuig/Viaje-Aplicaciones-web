@@ -10,15 +10,6 @@ El destino elegido es Menorca, una isla de las Islas Baleares conocida por sus p
 
 El presupuesto máximo disponible para el viaje es de **1.500 €**.
 
-La práctica está dividida en cuatro fases:
-
-- Fase 1: El correo electrónico.
-- Fase 2: Comprobar el acceso.
-- Fase 3: El viaje.
-- Fase 4: Permisos y pruebas.
-
----
-
 # 2. Herramientas de Google utilizadas
 
 | Herramienta | Propósito | Categoría |
@@ -30,7 +21,6 @@ La práctica está dividida en cuatro fases:
 | Google Drive | Guardar y compartir archivos | Almacenamiento |
 | Google Docs | Crear documentos | Productividad |
 
----
 
 # 3. FASE 1: El correo electrónico
 
