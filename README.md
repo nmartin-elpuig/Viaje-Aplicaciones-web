@@ -103,93 +103,10 @@ Para desplazarse por Menorca se plantea utilizar un coche de alquiler, ya que pe
 
 ## 5.2. Itinerario de siete días
 
-### Día 1: Llegada a Menorca y visita a Ciutadella
+Imagen de la organizacion de los 7 dias en el google calendar
 
-El primer día estará dedicado a llegar a Menorca, instalarse en el alojamiento y conocer Ciutadella.
+(Captura google calendar)
 
-Actividades:
-- Llegada a la isla.
-- Traslado al alojamiento.
-- Visita al centro histórico de Ciutadella.
-- Paseo por el puerto.
-- Cena y descanso.
-
-(CAPTURA: capturas/dia1-ciutadella.png)
-
-### Día 2: Calas del sur
-
-El segundo día estará dedicado a conocer algunas de las calas más conocidas de Menorca.
-
-Actividades:
-- Visitar Cala Turqueta.
-- Disfrutar de sus aguas cristalinas.
-- Visitar Cala Macarella.
-- Pasear y disfrutar del paisaje.
-- Regresar al alojamiento.
-
-(CAPTURA: capturas/dia2-calas-sur.png)
-
-### Día 3: Norte de Menorca
-
-El tercer día se visitará la zona norte de la isla.
-
-Actividades:
-- Visitar Cala Pregonda.
-- Disfrutar de sus paisajes naturales.
-- Visitar el pueblo de Fornells.
-- Subir al Monte Toro para contemplar las vistas de Menorca.
-
-(CAPTURA: capturas/dia3-norte-menorca.png)
-
-### Día 4: Parque Natural y Faro de Favàritx
-
-El cuarto día estará dedicado a conocer la naturaleza de Menorca.
-
-Actividades:
-- Visitar el Parque Natural de s'Albufera des Grau.
-- Disfrutar de sus paisajes y senderos.
-- Visitar el Faro de Favàritx.
-- Hacer fotografías y disfrutar del entorno natural.
-
-(CAPTURA: capturas/dia4-albufera-favaritx.png)
-
-### Día 5: Binibeca y el sureste
-
-El quinto día se visitará la zona sureste de la isla.
-
-Actividades:
-- Pasear por Binibeca Vell.
-- Visitar la playa de Binibèquer.
-- Conocer Cales Coves.
-- Visitar la fortaleza de La Mola.
-- Pasear por el puerto de Cales Fonts, en Es Castell.
-
-(CAPTURA: capturas/dia5-binibeca.png)
-
-### Día 6: Cultura y Cala Mitjana
-
-El sexto día estará dedicado a conocer el patrimonio histórico y disfrutar de otra playa.
-
-Actividades:
-- Visitar la Naveta des Tudons.
-- Conocer la historia de la cultura talayótica.
-- Visitar Cala Mitjana.
-- Disfrutar de la playa y del paisaje.
-
-(CAPTURA: capturas/dia6-cultura-mitjana.png)
-
-### Día 7: Son Bou y regreso
-
-El último día estará dedicado a disfrutar de las últimas horas en Menorca.
-
-Actividades:
-- Visitar la playa de Son Bou.
-- Disfrutar de un último baño.
-- Recoger el equipaje.
-- Traslado al aeropuerto o puerto.
-- Regreso al lugar de origen.
-
-(CAPTURA: capturas/dia7-son-bou.png)
 
 ## 5.3. Crear la ruta en Google Maps
 
