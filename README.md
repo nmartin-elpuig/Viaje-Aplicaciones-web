@@ -75,9 +75,8 @@ Los filtros utilizados son:
 
 Los filtros permiten clasificar los mensajes según el remitente, el asunto o determinadas palabras.
 
-(CAPTURA: capturas/filtros-gmail.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8eade28c-178d-42d9-87ae-e0e758c04894" />
 
-(CAPTURA: capturas/lista-filtros.png)
 
 ## 3.5. Respuesta automática de vacaciones
 
