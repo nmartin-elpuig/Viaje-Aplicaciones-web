@@ -285,7 +285,6 @@ Por último, Google Calendar permite organizar las actividades, crear eventos, e
 
 En conclusión, este proyecto demuestra cómo las herramientas de Google facilitan la organización, la comunicación, la planificación y el trabajo colaborativo.
 
----
 
 # 8. Fuentes de información
 
@@ -295,7 +294,3 @@ En conclusión, este proyecto demuestra cómo las herramientas de Google facilit
 - [Google Sheets](https://sheets.google.com/)
 - [Google Calendar](https://calendar.google.com/)
 - [Gmail](https://mail.google.com/)
-
----
-
-**Proyecto realizado como práctica de organización de un viaje a Menorca utilizando herramientas de Google.**
