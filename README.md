@@ -156,22 +156,16 @@ También se utiliza la función IF para mostrar una alerta cuando se supera el p
 De esta manera, podemos comprobar si el viaje se mantiene dentro del presupuesto establecido.
 
 **Enlace a Google Sheets:**
+(https://docs.google.com/spreadsheets/d/1QQ9dxGlx2VuMwTaaTSUg4APwgJjn4092bX1C-TVjLbU/edit?usp=sharing)
 
-(PEGA AQUÍ EL ENLACE REAL DE TU HOJA DE CÁLCULO)
+<img width="1386" height="627" alt="image" src="https://github.com/user-attachments/assets/45fa0031-4119-4c73-b1b9-87de274ad3d8" />
 
-(CAPTURA: capturas/presupuesto-google-sheets.png)
 
 ## 5.5. Compartir la hoja de cálculo
 
 La hoja de cálculo se comparte con el profesor o con un compañero mediante permisos de visualización.
 
 De esta forma, otras personas pueden consultar el presupuesto sin modificar los datos.
-
-**Enlace para compartir la hoja:**
-
-(PEGA AQUÍ EL ENLACE COMPARTIBLE DE GOOGLE SHEETS)
-
-(CAPTURA: capturas/permisos-google-sheets.png)
 
 ## 5.6. Crear un calendario compartido
 
