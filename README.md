@@ -89,62 +89,6 @@ Esta respuesta sirve para informar automáticamente a las personas que envían u
 <img width="1374" height="450" alt="image" src="https://github.com/user-attachments/assets/85591066-211f-4f93-94da-c53b59321d76" />
 
 
----
-
-# 4. FASE 2: Comprobar el acceso
-
-## 4.1. Comprobar la configuración IMAP
-
-Se debe comprobar que el acceso IMAP está activado y revisar los parámetros de configuración de la cuenta.
-
-Esto permite verificar que el correo puede sincronizarse correctamente con otros dispositivos o aplicaciones.
-
-(CAPTURA: capturas/configuracion-imap.png)
-
-## 4.2. Enviar correos entre las dos cuentas
-
-Se han utilizado dos sesiones diferentes de Gmail para enviar un mensaje desde una cuenta a la otra.
-
-El mensaje está relacionado con la organización del viaje a Menorca.
-
-**Ejemplo de asunto:** Organización del viaje a Menorca.
-
-Se debe comprobar que el mensaje llega correctamente y recibe la etiqueta correspondiente según los filtros configurados.
-
-**Resultado esperado:** El correo llega a la segunda cuenta y se organiza automáticamente.
-
-(CAPTURA: capturas/envio-correo.png)
-
-(CAPTURA: capturas/correo-recibido-etiqueta.png)
-
-## 4.3. Comprobar la respuesta automática
-
-Se ha enviado un correo de prueba a la cuenta que tiene activada la respuesta automática.
-
-Se debe comprobar que el destinatario recibe el mensaje automático de vacaciones.
-
-(CAPTURA: capturas/prueba-respuesta-automatica.png)
-
-## 4.4. Revisar las cabeceras del correo electrónico
-
-Las cabeceras originales de un correo permiten comprobar información relacionada con su envío y autenticación.
-
-Los tres mecanismos principales son:
-
-- **SPF:** comprueba si el servidor que envía el correo está autorizado para utilizar el dominio.
-- **DKIM:** utiliza una firma digital para comprobar que el mensaje está asociado al dominio que lo envía y que no ha sido modificado.
-- **DMARC:** establece políticas para gestionar los mensajes que no superan las comprobaciones SPF o DKIM.
-
-(CAPTURA: capturas/cabeceras-spf-dkim-dmarc.png)
-
-## 4.5. Lista de pruebas del correo
-
-Se ha preparado una lista de pruebas para comprobar que los filtros y la respuesta automática funcionan correctamente.
-
-(CAPTURA: capturas/pruebas-correo.png)
-
----
-
 # 5. FASE 3: El viaje a Menorca
 
 ## 5.1. Descripción del viaje
