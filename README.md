@@ -58,7 +58,8 @@ Permite descargar los correos electrónicos desde el servidor al dispositivo. De
 
 Se ha creado una etiqueta llamada IMPORTANTE y se le ha asignado el color verde para identificar fácilmente los mensajes relacionados con la organización del viaje a Menorca.
 
-(CAPTURA: capturas/etiqueta-importante.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/68f79611-85c8-4b07-a544-feb783732d84" />
+
 
 ## 3.4. Crear cinco filtros en Gmail
 
