@@ -30,9 +30,9 @@ Para realizar las pruebas se necesitan dos cuentas de Google: una cuenta princip
 
 Estas cuentas permitirán comprobar el envío y la recepción de correos electrónicos relacionados con la organización del viaje.
 
-**Cuenta principal:** (ESCRIBE AQUÍ TU GMAIL)
+**Cuenta principal:** nmartin@elpuig.xeill.net
 
-**Segunda cuenta:** (ESCRIBE AQUÍ EL SEGUNDO GMAIL)
+**Segunda cuenta:** nachofcb99@gmail.com
 
 ## 3.2. Diferencias entre IMAP y POP3
 
