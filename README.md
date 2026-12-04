@@ -1,4 +1,4 @@
-# ✈️ Práctica: Organiza un viaje a Menorca con Google
+#  Práctica: Organiza un viaje a Menorca con Google
 
 ## 1. Introducción
 
