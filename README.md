@@ -86,7 +86,8 @@ Se ha configurado una respuesta automática en Gmail con el mensaje:
 
 Esta respuesta sirve para informar automáticamente a las personas que envían un correo de que no estamos disponibles temporalmente.
 
-(CAPTURA: capturas/respuesta-automatica.png)
+<img width="1374" height="450" alt="image" src="https://github.com/user-attachments/assets/85591066-211f-4f93-94da-c53b59321d76" />
+
 
 ---
 
