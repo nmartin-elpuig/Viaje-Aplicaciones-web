@@ -32,7 +32,7 @@ El objetivo ha sido comprobar que los mensajes se envían y reciben correctament
 
 **Captura de pantalla:**
 
-![Envío de correo](capturas/envio-correo.png)
+<img width="863" height="721" alt="image" src="https://github.com/user-attachments/assets/8db606a7-cbd6-4697-8576-5d3897f890d4" />
 
 ### 3.2. Creación de un filtro en Gmail
 
